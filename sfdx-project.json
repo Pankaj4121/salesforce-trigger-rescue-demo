@@ -1,0 +1,9 @@
+{
+  "packageDirectories": [
+    { "path": "shared", "default": true },
+    { "path": "before" },
+    { "path": "after" }
+  ],
+  "name": "trigger-rescue-demo",
+  "sourceApiVersion": "66.0"
+}
